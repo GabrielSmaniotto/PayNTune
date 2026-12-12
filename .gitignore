@@ -1,0 +1,4 @@
+# o executavel vai na pagina de Releases, nao no codigo
+*.exe
+*.pdb
+*.TMP
